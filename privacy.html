@@ -1,0 +1,19 @@
+# 1. Create a local folder and copy privacy.html into it
+mkdir asin-state-checker-privacy
+cd asin-state-checker-privacy
+# Place privacy.html (the file I created) inside this folder
+
+# 2. Initialize git and commit
+git init
+git add privacy.html
+git commit -m "Add privacy policy page"
+
+# 3. Create remote repo on GitHub (replace placeholders)
+# - Either create via GitHub web UI (recommended) or via CLI:
+#    gh repo create your-username/your-repo --public --description "Privacy policy for ASIN State Checker" --confirm
+# - If you don't have gh CLI, create the repo on github.com/new
+
+# 4. Add remote and push
+git remote add origin https://github.com/your-username/your-repo.git
+git branch -M main
+git push -u origin main
